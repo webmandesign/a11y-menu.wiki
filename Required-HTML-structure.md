@@ -32,14 +32,17 @@ If the menu item contains a sub menu, script applies `aria-haspopup="true"` attr
 For example, [in WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this would usually be `li.menu-item` or `li.menu-item.menu-item-has-children` respectively.
 
 ## `<a href="...">...</a>`
+**Must be a direct descendant of the `<MenuItem>`.**
 
-This is your menu item link. **Must be a direct descendant of the `<MenuItem>`.** The HTML should be [`<a>`](https://www.w3schools.com/tags/tag_a.asp).
+This is your menu item link. The HTML should be [`<a>`](https://www.w3schools.com/tags/tag_a.asp).
 
 The script applies its touch event logic on `a[href]` selectors.
 
 ## `<SubMenuContainer>`
 
-This is your sub menu item container. **Must be a direct descendant of the `<MenuItem>`.** The HTML tag is irrelevant, but usually this is an unordered list tag, the [`<ul>`](https://www.w3schools.com/tags/tag_ul.asp).
+**Must be a direct descendant of the `<MenuItem>`.**
+
+This is your sub menu item container. The HTML tag is irrelevant, but usually this is an unordered list tag, the [`<ul>`](https://www.w3schools.com/tags/tag_ul.asp).
 
 The selector is configurable in script options, by default it looks for `.sub-menu`.
 
