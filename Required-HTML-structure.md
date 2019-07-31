@@ -21,7 +21,7 @@ For script to work well, you need to make sure your navigation menu follows this
 
 This is your navigation menu container. The HTML tag is irrelevant.
 
-The selector is configurable in script options, by default it looks for `nav .menu`.
+The selector is configurable in script options, by default it looks for `nav .menu`. The script runs all its logic on each instance of a container found.
 
 ## `<MenuItem>`
 
