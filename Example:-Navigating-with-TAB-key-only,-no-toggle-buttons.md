@@ -22,3 +22,5 @@ Everything else is controlled by some CSS code:
 ```
 @todo
 ```
+
+(Surely, this is only and example. Feel free to style your menus your way and adapt the code provided to your needs.)
