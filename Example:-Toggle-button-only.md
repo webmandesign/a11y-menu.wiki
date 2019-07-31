@@ -10,11 +10,19 @@ Here is the CSS code needed:
 
 ```
 .sub-menu {
-  display: none;
+	display: none;
 }
 
 .has-expanded-sub-menu > .sub-menu {
-  display: block;
+	display: block;
+}
+
+.button-toggle-sub-menu::before {
+	content: '+';
+}
+
+.has-expanded-sub-menu > .button-toggle-sub-menu::before {
+	content: '-';
 }
 ```
 
