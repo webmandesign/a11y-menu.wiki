@@ -35,21 +35,23 @@ Default is `has-expanded-sub-menu`.
 
 ### `button_selector` (optional)
 
-Configures a selector by which the script searches for the sub menu toggle button. By default the script creates these buttons for you. Modify this option when you are using a custom button (in that case don't forget to configure or empty the `button_attributes` option too). Providing an empty value bypasses the whole button functionality provided by the script.  
+Configures a selector by which the script searches for the sub menu toggle button.  
+By default the script creates these buttons for you. Modify this option when you are using a custom button (in which case don't forget to configure the `button_attributes` option too).  
+Providing an empty value bypasses the whole button functionality provided by the script.  
 Default is `button[aria-expanded]`.
 
 ### `button_attributes` (optional)
 
-If a toggle button is being created by the script, you can tweak its attributes here. Provide an object of `'attribute-name': 'value'` pairs. The only exception is `aria-label` attribute value, which can also take an object of:
+If a toggle button is being created by the script, you can tweak its attributes here. Provide an object of `'attribute': 'value'` pairs. The only exception is `aria-label` attribute, where you can also provide an object as a value:
 ```
 'aria-label': {
   'collapse': 'Collapse child menu',
   'expand': 'Expand child menu',
 }
 ```
-This will make sure the `aria-label` value is toggled with the state of the sub menu (if it is collapsed the `expand` value is used, if sub menu is expanded the `collapse` value is used).
+This will make sure the `aria-label` attribute value gets toggled with the state of the sub menu (if sub menu is collapsed the `expand` value is used, if sub menu is expanded the `collapse` value is used).
 
-Providing an empty value will bypass the button creation by the script.
+Providing an empty value bypasses the button creation by the script.
 
 See above for default value.
 
