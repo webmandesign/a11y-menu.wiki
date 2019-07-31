@@ -3,7 +3,7 @@ The script is fully configurable by supplying a global `a11yMenuConfig` options 
 ## Default option values
 
 ```
-{
+var a11yMenuConfig = {
   'menu_selector': 'nav .menu',
   'child_menu_selector': '.sub-menu',
   'expanded_class': 'has-expanded-sub-menu',
@@ -15,7 +15,7 @@ The script is fully configurable by supplying a global `a11yMenuConfig` options 
       'expand': 'Expand child menu',
     },
   },
-}
+};
 ```
 
 ### `menu_selector`
