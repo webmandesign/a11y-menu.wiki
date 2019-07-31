@@ -5,6 +5,6 @@ A navigational menu script transforming your inaccessible website navigational m
 Check out these useful information:
 
 - How to [configure script options](https://github.com/webmandesign/a11y-menu/wiki/Options)?
-- What is [required HTML structure](https://github.com/webmandesign/a11y-menu/wiki/Required-HTML-structure) of your navigational menus for script to work well?
+- What is [required HTML structure](https://github.com/webmandesign/a11y-menu/wiki/Required-HTML-structure) of your navigational menus for script to work?
 
 Contributors and contributions are welcome. Refer to our contributing guidelines for more information.
