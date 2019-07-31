@@ -25,7 +25,7 @@ The selector is configurable in script options, by default it looks for `nav .me
 
 ## `<MenuItem>`
 
-This is your navigational menu item container. The HTML tag is irrelevant, but usually this is a list item tag, the `<li>`.
+This is your navigational menu item container. The HTML tag is irrelevant, but usually this is a list item tag, the [`<li>`](https://www.w3schools.com/tags/tag_li.asp).
 
 If the menu item contains a sub menu, script applies `aria-haspopup="true"` attribute on the menu item. Also, if the menu item receives focus (within), the script applies class of `has-expanded-sub-menu` on the menu item. The class is configurable in script options.
 
@@ -33,10 +33,16 @@ For example, [in WordPress](https://developer.wordpress.org/reference/functions/
 
 ## `<a href="...">...</a>`
 
+This is your menu item link. **Must be a direct descendant of the `<MenuItem>`.** The HTML should be [`<a>`](https://www.w3schools.com/tags/tag_a.asp).
+
+The script applies its touch event logic on `a[href]` selectors.
+
 ## `<SubMenuContainer>`
 
-This is your sub menu item container. **Must be a direct descendant of the `<MenuItem>`.** The HTML tag is irrelevant, but usually this is an unordered list tag, the `<ul>`.
+This is your sub menu item container. **Must be a direct descendant of the `<MenuItem>`.** The HTML tag is irrelevant, but usually this is an unordered list tag, the [`<ul>`](https://www.w3schools.com/tags/tag_ul.asp).
 
 The selector is configurable in script options, by default it looks for `.sub-menu`.
+
+The script prepend the sub menu with a `<button class="button-toggle-sub-menu" aria-expanded="false/true" aria-label="Expand child menu/Collapse child menu"></button>` by default. The button is configurable via script options.
 
 For example, [in WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this would usually be `ul.sub-menu`.
