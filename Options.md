@@ -25,7 +25,7 @@ Default is `nav .menu`.
 
 ### `child_menu_selector`
 
-Required option. Configures a selector by which the script searches for your sub menu containers.  
+Required option. Configures a selector by which the script searches for your sub menu containers in each menu container.  
 Default is `.sub-menu`.
 
 ### `expanded_class`
