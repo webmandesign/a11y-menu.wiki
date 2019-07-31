@@ -6,5 +6,7 @@ Check out these useful information:
 
 - How to [configure script options](https://github.com/webmandesign/a11y-menu/wiki/Options)?
 - What is [required HTML structure](https://github.com/webmandesign/a11y-menu/wiki/Required-HTML-structure) of your navigational menus for script to work?
+- Usecase: [Toggle button on small screens, keyboard TAB on large screens]()
+- Usecase: [Toggle button only]()
 
 Contributors and contributions are welcome. Refer to our contributing guidelines for more information.
