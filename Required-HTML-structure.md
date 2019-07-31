@@ -25,7 +25,7 @@ The selector is configurable in script options, by default it looks for `nav .me
 
 ## `<MenuItem>`
 
-This is your menu item container. The HTML tag is irrelevant, but usually this is a list item tag, the [`<li>`](https://www.w3schools.com/tags/tag_li.asp).
+This is your menu item container. The HTML tag is irrelevant, usually it is a list item tag, the [`<li>`](https://www.w3schools.com/tags/tag_li.asp).
 
 If the menu item contains a sub menu, script applies `aria-haspopup="true"` attribute on the menu item. Also, if the menu item receives focus (within), the script applies class of `has-expanded-sub-menu` on the menu item. The class is configurable in script options.
 
