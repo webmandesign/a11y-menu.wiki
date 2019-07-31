@@ -20,6 +20,17 @@ var a11yMenuConfig = {
 Everything else is controlled by some CSS code:
 
 ```
+.sub-menu {
+	/**
+	 * IMPORTANT:
+	 * We can not hide a sub menu with `display: none;`
+	 * as it prevents any element within to receive focus,
+	 * thus rendering such sub menu completely inaccessible.
+	 */
+	transform: scaleY(0);
+	transform-origin: top left;
+}
+
 @todo
 ```
 
