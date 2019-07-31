@@ -49,7 +49,7 @@ If a toggle button is being created by the script, you can tweak its attributes 
   'expand': 'Expand child menu',
 }
 ```
-This will make sure the `aria-label` attribute value gets toggled with the state of the sub menu (if sub menu is collapsed the `expand` value is used, if sub menu is expanded the `collapse` value is used).
+This will cause `aria-label` attribute value to toggle depending on the state of the sub menu (if sub menu is collapsed the `expand` value is used, if sub menu is expanded the `collapse` value is used).
 
 Providing an empty value bypasses the button creation by the script.
 
