@@ -21,7 +21,7 @@ var a11yMenuConfig = {
 ### `menu_selector`
 
 Required option.  
-Configures a selector by which the script searches for your menu container(s).  
+Configures a selector by which the script searches for your [menu container(s)](/Required-HTML-structure#container).  
 Default is `nav .menu`.
 
 ### `child_menu_selector`
