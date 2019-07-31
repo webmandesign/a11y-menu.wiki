@@ -11,4 +11,4 @@ Leaving the script do its job we can control everything with some CSS code:
 @todo
 ```
 
-(Surely, this is only and example. Feel free to style your menus your way and adapt the code provided to your needs.)
+(Surely, this is only an example. Feel free to style your menus your way and adapt the code provided to your needs.)
