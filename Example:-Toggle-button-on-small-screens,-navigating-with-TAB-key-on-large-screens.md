@@ -8,7 +8,7 @@ No need to tweak the [script options](/webmandesign/a11y-menu/wiki/Options) real
 Leaving the script do its job we can control everything with some CSS code. Here we are using a mobile-first approach to our styles:
 
 ```
-/* Changing toggle button state visibly */
+/* Changing toggle button state visibly: */
 
 	.button-toggle-sub-menu::before {
 		content: '+';
@@ -18,7 +18,7 @@ Leaving the script do its job we can control everything with some CSS code. Here
 		content: '-';
 	}
 
-/* Toggling sub menu on small screen */
+/* Toggling sub menu on small screen: */
 
 	.sub-menu {
 		display: none;
@@ -28,7 +28,7 @@ Leaving the script do its job we can control everything with some CSS code. Here
 		display: block;
 	}
 
-/* Toggling sub menu on large screen */
+/* Toggling sub menu on large screen: */
 @media (min-width: 1025px) {
 
 	.sub-menu {
