@@ -9,25 +9,21 @@ Yep, this is all we need. We just leave the script do its job and we can control
 Here is the CSS code needed:
 
 ```
-/* Toggling sub menu on small screen */
+/* Toggling sub menu: */
+.sub-menu {
+	display: none;
+}
+.has-expanded-sub-menu > .sub-menu {
+	display: block;
+}
 
-	.sub-menu {
-		display: none;
-	}
-
-	.has-expanded-sub-menu > .sub-menu {
-		display: block;
-	}
-
-/* Changing toggle button state visibly */
-
-	.button-toggle-sub-menu::before {
-		content: '+';
-	}
-
-	.has-expanded-sub-menu > .button-toggle-sub-menu::before {
-		content: '-';
-	}
+/* Changing toggle button state visibly: */
+.button-toggle-sub-menu::before {
+	content: '+';
+}
+.has-expanded-sub-menu > .button-toggle-sub-menu::before {
+	content: '-';
+}
 ```
 
 (Surely, this is only an example. Feel free to style your menus your way and adapt the code provided to your needs.)
