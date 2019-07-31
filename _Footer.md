@@ -1,0 +1,1 @@
+&copy; 2019 [WebMan Design, Oliver Juhas](https://www.webmandesign.eu/)
