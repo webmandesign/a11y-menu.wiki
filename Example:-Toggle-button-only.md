@@ -1,6 +1,7 @@
 This is actually pretty easy use case when we only have a sub menu toggle button. Sub menus are being expanded and collapsed only on toggle button click/touch/press.
 
-How to:
+How to:  
+No need to tweak the [script options](/webmandesign/a11y-menu/wiki/Options) really, unless you need to customize selectors and/or class. Otherwise, everything is done in CSS code.
 
 ## CSS styles
 
