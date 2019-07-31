@@ -31,7 +31,17 @@ Everything else is controlled by some CSS code:
 	transform-origin: top left;
 }
 
-@todo
+.has-expanded-sub-menu > .sub-menu {
+	transform: scaleY(1);
+}
+
+.button-toggle-sub-menu::before {
+	content: '+';
+}
+
+.has-expanded-sub-menu > .button-toggle-sub-menu::before {
+	content: '-';
+}
 ```
 
-(Surely, this is only and example. Feel free to style your menus your way and adapt the code provided to your needs.)
+(Surely, this is only an example. Feel free to style your menus your way and adapt the code provided to your needs.)
