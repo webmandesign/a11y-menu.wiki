@@ -62,7 +62,7 @@ In WordPress you can configure the options after [enqueuing the `a11y-menu.dist.
 ```
 <?php
 
-function enqueue_a11y_menu() {
+function my_enqueue_a11y_menu() {
   $options = array(
     'menu_selector'       => 'nav .menu',
     'child_menu_selector' => '.sub-menu',
@@ -71,14 +71,14 @@ function enqueue_a11y_menu() {
     'button_attributes'   => array(
       'class'      => 'button-toggle-sub-menu',
       'aria-label' => array(
-        'collapse' => esc_html__( 'Collapse child menu', 'your-text-domain' ),
-        'expand'   => esc_html__( 'Expand child menu', 'your-text-domain' ),
+        'collapse' => esc_html__( 'Collapse child menu', 'my-text-domain' ),
+        'expand'   => esc_html__( 'Expand child menu', 'my-text-domain' ),
       ),
     ),
   );
 
-  wp_enqueue_script( 'a11y-menu', 'https://your.url/path/to/a11y-menu.dist.min.js', array(), '1.0.0', true );
+  wp_enqueue_script( 'a11y-menu', 'https://my.url/path/to/a11y-menu.dist.min.js', array(), '1.0.0', true );
   wp_localize_script( 'a11y-menu', 'a11yMenuConfig', $options );
 }
-add_action( '', '' );
+add_action( 'wp_enqueue_scripts', 'my_enqueue_a11y_menu' );
 ```
