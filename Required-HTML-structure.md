@@ -47,7 +47,7 @@ This is your sub menu container. The HTML tag is irrelevant, but usually this is
 
 The selector is configurable in script options, by default it looks for `.sub-menu`.
 
-The script prepend the sub menu with a `<button class="button-toggle-sub-menu" aria-expanded="false/true" aria-label="Expand child menu/Collapse child menu"></button>` by default. The button is configurable via script options. Clicking the button toggles `has-expanded-sub-menu` class on the parent menu item and toggles value for button `aria-expanded` and `aria-label` attributes.
+The script prepend the sub menu with a `<button class="button-toggle-sub-menu" aria-expanded="false" aria-label="Expand child menu"></button>` by default. The button is configurable via script options. Clicking the button toggles `has-expanded-sub-menu` class on the parent menu item and toggles value for button `aria-expanded` and `aria-label` attributes.
 
 _Example:_  
 [In WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this usually is `ul.sub-menu`.
