@@ -20,28 +20,32 @@ var a11yMenuConfig = {
 Everything else is controlled by some CSS code:
 
 ```
-.sub-menu {
-	/**
-	 * IMPORTANT:
-	 * We can not hide a sub menu with `display: none;`
-	 * as it prevents any element within to receive focus,
-	 * thus rendering such sub menu completely inaccessible.
-	 */
-	transform: scaleY(0);
-	transform-origin: top left;
-}
+/* Toggling sub menu: */
 
-.has-expanded-sub-menu > .sub-menu {
-	transform: scaleY(1);
-}
+	.sub-menu {
+		/**
+		 * IMPORTANT:
+		 * We can not hide a sub menu with `display: none;`
+		 * as it prevents any element within to receive focus,
+		 * thus rendering such sub menu completely inaccessible.
+		 */
+		transform: scaleY(0);
+		transform-origin: top left;
+	}
 
-.button-toggle-sub-menu::before {
-	content: '+';
-}
+	.has-expanded-sub-menu > .sub-menu {
+		transform: scaleY(1);
+	}
 
-.has-expanded-sub-menu > .button-toggle-sub-menu::before {
-	content: '-';
-}
+/* Changing toggle button state visibly: */
+
+	.button-toggle-sub-menu::before {
+		content: '+';
+	}
+
+	.has-expanded-sub-menu > .button-toggle-sub-menu::before {
+		content: '-';
+	}
 ```
 
 (Surely, this is only an example. Feel free to style your menus your way and adapt the code provided to your needs.)
