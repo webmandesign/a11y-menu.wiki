@@ -81,4 +81,5 @@ function my_enqueue_a11y_menu() {
   wp_localize_script( 'a11y-menu', 'a11yMenuConfig', $options );
 }
 add_action( 'wp_enqueue_scripts', 'my_enqueue_a11y_menu' );
+
 ```
