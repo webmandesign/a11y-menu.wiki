@@ -4,6 +4,6 @@ How to:
 
 ## CSS styles
 
-Yes, this is all we need. We just leave the script do its job and we can control everything with some CSS styles:
+Yep, this is all we need. We just leave the script do its job and we can control everything with some CSS styles:
 ```
 ```
