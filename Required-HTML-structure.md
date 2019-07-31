@@ -19,13 +19,13 @@ For script to work well, you need to make sure your navigation menu follows this
 
 ## `<Container>`
 
-This is your navigational menu container. The HTML tag is irrelevant.
+This is your navigation menu container. The HTML tag is irrelevant.
 
 The selector is configurable in script options, by default it looks for `nav .menu`.
 
 ## `<MenuItem>`
 
-This is your navigational menu item container. The HTML tag is irrelevant, but usually this is a list item tag, the [`<li>`](https://www.w3schools.com/tags/tag_li.asp).
+This is your menu item container. The HTML tag is irrelevant, but usually this is a list item tag, the [`<li>`](https://www.w3schools.com/tags/tag_li.asp).
 
 If the menu item contains a sub menu, script applies `aria-haspopup="true"` attribute on the menu item. Also, if the menu item receives focus (within), the script applies class of `has-expanded-sub-menu` on the menu item. The class is configurable in script options.
 
@@ -42,7 +42,7 @@ The script applies its touch event logic on `a[href]` selectors.
 
 **Must be a direct descendant of the `<MenuItem>`.**
 
-This is your sub menu item container. The HTML tag is irrelevant, but usually this is an unordered list tag, the [`<ul>`](https://www.w3schools.com/tags/tag_ul.asp).
+This is your sub menu container. The HTML tag is irrelevant, but usually this is an unordered list tag, the [`<ul>`](https://www.w3schools.com/tags/tag_ul.asp).
 
 The selector is configurable in script options, by default it looks for `.sub-menu`.
 
