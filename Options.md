@@ -57,3 +57,28 @@ See above for default value.
 
 
 ## Example: WordPress
+
+In WordPress you can configure the options after [enqueuing the `a11y-menu.dist.min.js` file](https://developer.wordpress.org/reference/functions/wp_enqueue_script/) with [`wp_localize_script()`](https://developer.wordpress.org/reference/functions/wp_localize_script/):
+```
+<?php
+
+function enqueue_a11y_menu() {
+  $options = array(
+    'menu_selector'       => 'nav .menu',
+    'child_menu_selector' => '.sub-menu',
+    'expanded_class'      => 'has-expanded-sub-menu',
+    'button_selector'     => 'button[aria-expanded]',
+    'button_attributes'   => array(
+      'class'      => 'button-toggle-sub-menu',
+      'aria-label' => array(
+        'collapse' => esc_html__( 'Collapse child menu', 'your-text-domain' ),
+        'expand'   => esc_html__( 'Expand child menu', 'your-text-domain' ),
+      ),
+    ),
+  );
+
+  wp_enqueue_script( 'a11y-menu', 'https://your.url/path/to/a11y-menu.dist.min.js', array(), '1.0.0', true );
+  wp_localize_script( 'a11y-menu', 'a11yMenuConfig', $options );
+}
+add_action( '', '' );
+```
