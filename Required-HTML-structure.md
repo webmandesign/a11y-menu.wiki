@@ -37,7 +37,7 @@ _Example:_
 
 This is your menu item link. The HTML should be [`<a>`](https://www.w3schools.com/tags/tag_a.asp).
 
-If the menu item contains a sub menu, the script applies its touch event logic on `a[href]` selector. Also, focusing such link applies a `has-expanded-sub-menu` class on the menu item.
+If the menu item contains a sub menu, the script applies its touch event logic on `a[href]` selector. Also, focusing such link applies a `has-expanded-sub-menu` class on the menu item (and its parents).
 
 ## `<SubMenuContainer>`
 
@@ -47,7 +47,7 @@ This is your sub menu container. The HTML tag is irrelevant, but usually this is
 
 The selector is configurable in script options, by default it looks for `.sub-menu`.
 
-The script prepend the sub menu with a `<button class="button-toggle-sub-menu" aria-expanded="false/true" aria-label="Expand child menu/Collapse child menu"></button>` by default. The button is configurable via script options.
+The script prepend the sub menu with a `<button class="button-toggle-sub-menu" aria-expanded="false/true" aria-label="Expand child menu/Collapse child menu"></button>` by default. The button is configurable via script options. Clicking the button toggles `has-expanded-sub-menu` class on the parent menu item and toggles value for button `aria-expanded` and `aria-label` attributes.
 
 _Example:_  
 [In WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this usually is `ul.sub-menu`.
