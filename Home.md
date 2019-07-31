@@ -11,7 +11,7 @@ Check out these useful information:
 
 - [Toggle button on small screens, navigating with TAB key on large screens](/webmandesign/a11y-menu/wiki/Usecase:-Toggle-button-on-small-screens,-navigating-with-TAB-key-on-large-screens)
 - [Toggle button only](/webmandesign/a11y-menu/wiki/Usecase:-Toggle-button-only)
-- [Usecase: Navigating with TAB key only, no toggle buttons](/webmandesign/a11y-menu/wiki/Usecase:-Navigating-with-TAB-key-only,-no-toggle-buttons)
+- [Navigating with TAB key only, no toggle buttons](/webmandesign/a11y-menu/wiki/Usecase:-Navigating-with-TAB-key-only,-no-toggle-buttons)
 
 ## Contributions
 
