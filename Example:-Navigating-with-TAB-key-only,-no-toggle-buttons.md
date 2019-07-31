@@ -48,4 +48,4 @@ Everything else is controlled by some CSS code:
 	}
 ```
 
-(Surely, this is only an example. Feel free to style your menus your way and adapt the code provided to your needs.)
+(Surely, this is only an example of essential code. Feel free to style your menus your way and adapt the code provided to your needs.)
