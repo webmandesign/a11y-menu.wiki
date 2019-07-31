@@ -7,11 +7,11 @@ Check out these useful information:
 - How to [configure script options](/webmandesign/a11y-menu/wiki/Options)?
 - What is [required HTML structure](/webmandesign/a11y-menu/wiki/Required-HTML-structure) of your navigational menus for script to work?
 
-## Use cases
+## Use cases (examples)
 
-- [Toggle button on small screens, navigating with TAB key on large screens](/webmandesign/a11y-menu/wiki/Usecase:-Toggle-button-on-small-screens,-navigating-with-TAB-key-on-large-screens)
-- [Toggle button only](/webmandesign/a11y-menu/wiki/Usecase:-Toggle-button-only)
-- [Navigating with TAB key only, no toggle buttons](/webmandesign/a11y-menu/wiki/Usecase:-Navigating-with-TAB-key-only,-no-toggle-buttons)
+- [Toggle button on small screens, navigating with TAB key on large screens](/webmandesign/a11y-menu/wiki/Example:-Toggle-button-on-small-screens,-navigating-with-TAB-key-on-large-screens)
+- [Toggle button only](/webmandesign/a11y-menu/wiki/Example:-Toggle-button-only)
+- [Navigating with TAB key only, no toggle buttons](/webmandesign/a11y-menu/wiki/Example:-Navigating-with-TAB-key-only,-no-toggle-buttons)
 
 ## Contributions
 
