@@ -4,15 +4,15 @@ The script is fully configurable by supplying a global `a11yMenuConfig` options 
 
 ```
 var a11yMenuConfig = {
-  'menu_selector': 'nav .menu',
-  'child_menu_selector': '.sub-menu',
-  'expanded_class': 'has-expanded-sub-menu',
-  'button_selector': 'button[aria-expanded]',
-  'button_attributes': {
-    'class': 'button-toggle-sub-menu',
-    'aria-label': {
-      'collapse': 'Collapse child menu',
-      'expand': 'Expand child menu',
+  'menu_selector'       : 'nav .menu',
+  'child_menu_selector' : '.sub-menu',
+  'expanded_class'      : 'has-expanded-sub-menu',
+  'button_selector'     : 'button[aria-expanded]',
+  'button_attributes'   : {
+    'class'      : 'button-toggle-sub-menu',
+    'aria-label' : {
+      'collapse' : 'Collapse child menu',
+      'expand'   : 'Expand child menu',
     },
   },
 };
