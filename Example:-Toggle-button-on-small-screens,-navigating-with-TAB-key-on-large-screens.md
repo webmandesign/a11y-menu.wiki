@@ -5,10 +5,10 @@ No need to tweak the [script options](/webmandesign/a11y-menu/wiki/Options) real
 
 ## CSS styles
 
-Leaving the script do its job we can control everything with some CSS code:
+Leaving the script do its job we can control everything with some CSS code. Here we are using a mobile-first approach to our styles:
 
 ```
-@todo
+
 ```
 
 (Surely, this is only an example. Feel free to style your menus your way and adapt the code provided to your needs.)
