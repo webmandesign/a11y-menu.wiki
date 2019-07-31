@@ -29,7 +29,7 @@ This is your menu item container. The HTML tag is irrelevant, usually it is a li
 
 If the menu item contains a sub menu, script applies `aria-haspopup="true"` attribute on the menu item. Also, if the menu item receives focus (within), the script applies class of `has-expanded-sub-menu` on the menu item. The class is configurable in script options.
 
-For example, [in WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this would usually be `li.menu-item` or `li.menu-item.menu-item-has-children` respectively.
+_Example:_ [In WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this would usually be `li.menu-item` or `li.menu-item.menu-item-has-children` respectively.
 
 ## `<a href="...">...</a>`
 **Must be a direct descendant of the `<MenuItem>`.**
@@ -48,4 +48,4 @@ The selector is configurable in script options, by default it looks for `.sub-me
 
 The script prepend the sub menu with a `<button class="button-toggle-sub-menu" aria-expanded="false/true" aria-label="Expand child menu/Collapse child menu"></button>` by default. The button is configurable via script options.
 
-For example, [in WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this would usually be `ul.sub-menu`.
+_Example:_ [In WordPress](https://developer.wordpress.org/reference/functions/wp_nav_menu/) this would usually be `ul.sub-menu`.
