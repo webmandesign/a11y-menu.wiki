@@ -37,7 +37,7 @@ _Example:_
 
 This is your menu item link. The HTML should be [`<a>`](https://www.w3schools.com/tags/tag_a.asp).
 
-The script applies its touch event logic on `a[href]` selectors.
+If the menu item contains a sub menu, the script applies its touch event logic on `a[href]` selectors. Also, focusing such link applies a `has-expanded-sub-menu` class on the menu item.
 
 ## `<SubMenuContainer>`
 
