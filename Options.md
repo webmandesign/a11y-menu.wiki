@@ -21,13 +21,13 @@ var a11yMenuConfig = {
 ### `menu_selector`
 
 Required option.  
-Configures a selector by which the script searches for your [menu container(s)](/Required-HTML-structure#container).  
+Configures a selector by which the script searches for your [menu container(s)](/webmandesign/a11y-menu/wiki/Required-HTML-structure#container).  
 Default is `nav .menu`.
 
 ### `child_menu_selector`
 
 Required option.  
-Configures a selector by which the script searches for your sub menu containers in each menu container.  
+Configures a selector by which the script searches for your [sub menu containers](/webmandesign/a11y-menu/wiki/Required-HTML-structure#submenucontainer) in each menu container.  
 Default is `.sub-menu`.
 
 ### `expanded_class`
