@@ -18,27 +18,27 @@ var a11yMenuConfig = {
 };
 ```
 
-### Required `menu_selector`
+### `menu_selector` (required)
  
 Configures a selector by which the script searches for your [menu container(s)](/webmandesign/a11y-menu/wiki/Required-HTML-structure#container).  
 Default is `nav .menu`.
 
-### Required `child_menu_selector`
+### `child_menu_selector` (required)
  
 Configures a selector by which the script searches for your [sub menu containers](/webmandesign/a11y-menu/wiki/Required-HTML-structure#submenucontainer) in each menu container.  
 Default is `.sub-menu`.
 
-### Required `expanded_class`
+### `expanded_class` (required)
  
-Configures a class the script applies on a focused menu item containing a sub menu.  
+Configures a class the script applies on a focused menu item(s) containing a sub menu.  
 Default is `has-expanded-sub-menu`.
 
-### Optional `button_selector`
+### `button_selector` (optional)
 
 Configures a selector by which the script searches for the sub menu toggle button. By default the script creates these buttons for you. Modify this option when you are using a custom button (in that case don't forget to configure or empty the `button_attributes` option too). Providing an empty value bypasses the whole button functionality provided by the script.  
 Default is `button[aria-expanded]`.
 
-### Optional `button_attributes`
+### `button_attributes` (optional)
 
 If a toggle button is being created by the script, you can tweak its attributes here. Provide an object of `'attribute-name': 'value'` pairs. The only exception is `aria-label` attribute value, which can also take an object of:
 ```
