@@ -29,25 +29,26 @@ Leaving the script do its job we can control everything with some CSS code. Here
 	}
 
 /* Toggling sub menu on large screen: */
-@media (min-width: 1025px) {
 
-	.sub-menu {
-		/**
-		 * IMPORTANT:
-		 * We can not hide a sub menu with `display: none;`
-		 * as it prevents any element within to receive focus,
-		 * thus rendering such sub menu completely inaccessible.
-		 */
-		display: block;
-		transform: scaleY(0);
-		transform-origin: top left;
+	@media (min-width: 1025px) {
+
+		.sub-menu {
+			/**
+			 * IMPORTANT:
+			 * We can not hide a sub menu with `display: none;`
+			 * as it prevents any element within to receive focus,
+			 * thus rendering such sub menu completely inaccessible.
+			 */
+			display: block;
+			transform: scaleY(0);
+			transform-origin: top left;
+		}
+
+		.has-expanded-sub-menu > .sub-menu {
+			transform: scaleY(1);
+		}
+
 	}
-
-	.has-expanded-sub-menu > .sub-menu {
-		transform: scaleY(1);
-	}
-
-}
 ```
 
 (Surely, this is only an example. Feel free to style your menus your way and adapt the code provided to your needs.)
