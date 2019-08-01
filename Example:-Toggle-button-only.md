@@ -1,11 +1,20 @@
 This is actually pretty easy use case when we only have a sub menu toggle button. Sub menus are being expanded and collapsed only on toggle button click/touch/press.
 
-How to:  
-No need to tweak the [script options](/webmandesign/a11y-menu/wiki/Options) really, unless you need to customize selectors and/or class. Otherwise, everything is done in CSS code.
+Here is how to achieve that:
 
-## CSS styles
+## 1. Configuring the script
 
-Yep, this is all we need. We just leave the script do its job and we can control everything with some CSS styles. We can also hide sub menus with `display: none;` as we do not need to check the focus within.
+We can turn off the functionality we don't need by providing the [`mode` option](/webmandesign/a11y-menu/wiki/Options):
+
+```
+var a11yMenuConfig = {
+	'mode' : [ 'button' ],
+};
+```
+
+## 2. Apply CSS styles
+
+Everything else is controlled by some CSS code. We can hide sub menus with `display: none;` as we do not need to check the focus within.
 
 Here is the CSS code needed:
 
