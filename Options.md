@@ -2,7 +2,7 @@ The script is fully configurable by supplying a global `a11yMenuConfig` options 
 
 ## Default option values
 
-```
+```javascript
 var a11yMenuConfig = {
 	'menu_selector'       : 'nav .menu',
 	'child_menu_selector' : '.sub-menu',
