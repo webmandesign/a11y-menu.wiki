@@ -6,7 +6,7 @@ Here is how to achieve that:
 
 We can turn off the functionality we don't need by providing the [`mode` option](/webmandesign/a11y-menu/wiki/Options):
 
-```
+```javascript
 var a11yMenuConfig = {
 	'mode' : [ 'button', 'touch', 'esc' ],
 };
@@ -18,7 +18,7 @@ Everything else is controlled by some CSS code. We can hide sub menus with `disp
 
 Here is the CSS code needed:
 
-```
+```css
 /* Toggling sub menu: */
 
 	.sub-menu {
