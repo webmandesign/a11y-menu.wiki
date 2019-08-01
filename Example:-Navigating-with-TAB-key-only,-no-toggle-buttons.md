@@ -16,7 +16,7 @@ var a11yMenuConfig = {
 
 Everything else is controlled by some CSS code:
 
-```
+```css
 @media (min-width: 1025px) {
 
 	.sub-menu {
