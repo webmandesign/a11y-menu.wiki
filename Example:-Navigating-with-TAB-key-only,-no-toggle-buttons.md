@@ -17,36 +17,47 @@ var a11yMenuConfig = {
 Everything else is controlled by some CSS code:
 
 ```
-/* Toggling sub menu: */
+@media (min-width: 1025px) {
 
-	@media (min-width: 1025px) {
+	.sub-menu {
+		/**
+		 * IMPORTANT:
+		 * We can not hide a sub menu with `display: none;`
+		 * as it prevents any element within to receive focus,
+		 * thus rendering such sub menu completely inaccessible.
+		 */
+		transform: scaleY(0);
+		transform-origin: top left;
+	}
 
-		.sub-menu {
-			/**
-			 * IMPORTANT:
-			 * We can not hide a sub menu with `display: none;`
-			 * as it prevents any element within to receive focus,
-			 * thus rendering such sub menu completely inaccessible.
-			 */
-			transform: scaleY(0);
-			transform-origin: top left;
+	/* Expanding the sub menu on mouse hover and TAB key: */
+	[aria-haspopup]:hover > .sub-menu,
+	.has-expanded-sub-menu > .sub-menu {
+		transform: scaleY(1);
+	}
+
+	/* Indicate sub menu toggle state: */
+
+		[aria-haspopup] {
+			position: relative;
+			padding-right: 20px;
 		}
 
-		.has-expanded-sub-menu > .sub-menu {
-			transform: scaleY(1);
+		[aria-haspopup]::before {
+			content: '+';
+			position: absolute;
+			right: 0;
+			width: 20px;
+			text-align: center;
 		}
 
-	}
+		/* Changing the state on menu item mouse hover and TAB key: */
+		[aria-haspopup]:hover::before,
+		.has-expanded-sub-menu::before {
+			content: '-';
+		}
 
-/* Changing toggle button state visibly: */
-
-	.button-toggle-sub-menu::before {
-		content: '+';
-	}
-
-	.has-expanded-sub-menu > .button-toggle-sub-menu::before {
-		content: '-';
-	}
+}
 ```
 
 And we are done :) Surely, this is only an example of essential code. Feel free to style your menus your way and adapt the code provided to your needs.
