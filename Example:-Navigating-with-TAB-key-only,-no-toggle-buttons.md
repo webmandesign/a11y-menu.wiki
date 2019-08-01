@@ -6,7 +6,7 @@ Here is how to achieve that:
 
 We can turn off the functionality we don't need by providing an empty values for [script options](/webmandesign/a11y-menu/wiki/Options):
 
-```
+```js
 var a11yMenuConfig = {
 	'mode' : [ 'tab', 'esc', 'touch' ],
 };
