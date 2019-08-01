@@ -1,6 +1,6 @@
 Welcome to the A11y Menu wiki!
 
-A navigational menu script transforming your inaccessible website navigational menus into a keyboard accessible ones. Created by [WebMan Design, Oliver Juhas](https://www.webmandesign.eu).
+A navigational menu script transforming your inaccessible website navigational menus into a keyboard accessible ones. Created by [WebMan Design](https://www.webmandesign.eu).
 
 Check out these useful information:
 
