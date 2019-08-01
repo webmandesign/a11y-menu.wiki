@@ -19,19 +19,23 @@ Everything else is controlled by some CSS code:
 ```
 /* Toggling sub menu: */
 
-	.sub-menu {
-		/**
-		 * IMPORTANT:
-		 * We can not hide a sub menu with `display: none;`
-		 * as it prevents any element within to receive focus,
-		 * thus rendering such sub menu completely inaccessible.
-		 */
-		transform: scaleY(0);
-		transform-origin: top left;
-	}
+	@media (min-width: 1025px) {
 
-	.has-expanded-sub-menu > .sub-menu {
-		transform: scaleY(1);
+		.sub-menu {
+			/**
+			 * IMPORTANT:
+			 * We can not hide a sub menu with `display: none;`
+			 * as it prevents any element within to receive focus,
+			 * thus rendering such sub menu completely inaccessible.
+			 */
+			transform: scaleY(0);
+			transform-origin: top left;
+		}
+
+		.has-expanded-sub-menu > .sub-menu {
+			transform: scaleY(1);
+		}
+
 	}
 
 /* Changing toggle button state visibly: */
