@@ -1,6 +1,6 @@
 For script to work well, you need to make sure your navigation menu follows this HTML structure:
 
-```
+```html
 <Container>
   ...
   <MenuItem>
