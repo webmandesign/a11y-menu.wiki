@@ -54,7 +54,7 @@ Leaving the script do its job we can control everything with some CSS code. Here
 
 		/**
 		 * Optionally, you can make the toggle button
-		 * unclickable on large screens.
+		 * non-clickable on large screens.
 		 * Or if you want, just hide it completely.
 		 */
 		.button-toggle-sub-menu {
