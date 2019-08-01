@@ -55,7 +55,7 @@ Default is `[ 'tab', 'esc', 'button', 'touch' ]`. (`touch` mode requires the `ta
 ## Example: WordPress
 
 In WordPress you can configure the options after [enqueuing the `a11y-menu.dist.min.js` file](https://developer.wordpress.org/reference/functions/wp_enqueue_script/) with [`wp_localize_script()`](https://developer.wordpress.org/reference/functions/wp_localize_script/):
-```
+```php
 <?php
 
 function my_enqueue_a11y_menu() {
