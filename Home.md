@@ -9,9 +9,9 @@ Check out these useful information:
 
 ## Use cases (examples)
 
-- [Toggle button on small screens, navigating with TAB key on large screens](/webmandesign/a11y-menu/wiki/Example:-Toggle-button-on-small-screens,-navigating-with-TAB-key-on-large-screens)
-- [Toggle button only](/webmandesign/a11y-menu/wiki/Example:-Toggle-button-only)
-- [Navigating with TAB key only, no toggle buttons](/webmandesign/a11y-menu/wiki/Example:-Navigating-with-TAB-key-only,-no-toggle-buttons)
+1. [Toggle button only](/webmandesign/a11y-menu/wiki/Example-1:-Toggle-button-only)
+2. [Navigating with TAB key only, no toggle buttons](/webmandesign/a11y-menu/wiki/Example-2:-Navigating-with-TAB-key-only,-no-toggle-buttons)
+3. [Toggle button on small screens, navigating with TAB key on large screens](/webmandesign/a11y-menu/wiki/Example-3:-Toggle-button-on-small-screens,-navigating-with-TAB-key-on-large-screens)
 
 ## Contributions
 
