@@ -8,12 +8,14 @@ No need to tweak the [script options](/webmandesign/a11y-menu/wiki/Options) real
 Leaving the script do its job we can control everything with some CSS code. Here we are using a mobile-first approach to our styles:
 
 ```
-/* Changing toggle button state visibly: */
+/* Indicate the toggle button state: */
 
 	.button-toggle-sub-menu::before {
 		content: '+';
 	}
 
+	/* Change the state on menu item mouse hover and TAB key: */
+	[aria-haspopup]:hover > .button-toggle-sub-menu::before,
 	.has-expanded-sub-menu > .button-toggle-sub-menu::before {
 		content: '-';
 	}
@@ -44,8 +46,19 @@ Leaving the script do its job we can control everything with some CSS code. Here
 			transform-origin: top left;
 		}
 
+		/* Expanding the sub menu on mouse hover and TAB key: */
+		[aria-haspopup]:hover > .sub-menu,
 		.has-expanded-sub-menu > .sub-menu {
 			transform: scaleY(1);
+		}
+
+		/**
+		 * Optionally, you can make the toggle button
+		 * unclickable on large screens.
+		 * Or if you want, just hide it completely.
+		 */
+		.button-toggle-sub-menu {
+			// pointer-events: none;
 		}
 
 	}
