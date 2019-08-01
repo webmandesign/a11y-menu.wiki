@@ -7,7 +7,7 @@ No need to tweak the [script options](/webmandesign/a11y-menu/wiki/Options) real
 
 Leaving the script do its job we can control everything with some CSS code. Here we are using a mobile-first approach to our styles:
 
-```
+```css
 /* Indicate the toggle button state: */
 
 	.button-toggle-sub-menu::before {
