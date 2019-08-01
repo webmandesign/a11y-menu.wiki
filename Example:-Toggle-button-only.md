@@ -8,7 +8,7 @@ We can turn off the functionality we don't need by providing the [`mode` option]
 
 ```
 var a11yMenuConfig = {
-	'mode' : [ 'button' ],
+	'mode' : [ 'button', 'touch', 'esc' ],
 };
 ```
 
