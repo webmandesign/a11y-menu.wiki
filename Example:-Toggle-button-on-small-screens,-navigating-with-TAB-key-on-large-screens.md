@@ -58,7 +58,7 @@ Leaving the script do its job we can control everything with some CSS code. Here
 		 * Or if you want, just hide it completely.
 		 */
 		.button-toggle-sub-menu {
-			// pointer-events: none;
+			pointer-events: none;
 		}
 
 	}
