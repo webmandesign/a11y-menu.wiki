@@ -15,4 +15,6 @@ Check out these useful information:
 
 ## Contributions
 
-Contributors and contributions are very welcome. If you have found a problem or want to suggest an improvement or a new feature, please [file a new issue first](/webmandesign/a11y-menu/issues). Then, if you want to contribute your code to A11y Menu, please fork the repository, create a new branch with `fix/`, `update/` or `add/` prefix depending on your changes, and submit your code in new pull request. Thank you! :)
+Contributors and contributions are very welcome. If you have found a problem or want to suggest an improvement or a new feature, please [file a new issue first](/webmandesign/a11y-menu/issues).
+
+Then, if you want to contribute your code to A11y Menu, please fork the repository, create a new branch with `fix/`, `update/` or `add/` prefix depending on your changes, and submit your code in new pull request. Thank you! :)
