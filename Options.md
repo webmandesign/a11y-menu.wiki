@@ -4,17 +4,24 @@ The script is fully configurable by supplying a global `a11yMenuConfig` options 
 
 ```
 var a11yMenuConfig = {
-  'menu_selector'       : 'nav .menu',
-  'child_menu_selector' : '.sub-menu',
-  'expanded_class'      : 'has-expanded-sub-menu',
-  'button_selector'     : 'button[aria-expanded]',
-  'button_attributes'   : {
-    'class'      : 'button-toggle-sub-menu',
-    'aria-label' : {
-      'collapse' : 'Collapse child menu',
-      'expand'   : 'Expand child menu',
-    },
-  },
+	// {String} Required navigational menu container(s) selector.
+	'menu_selector': 'nav .menu',
+	// {String} Required child menu selector.
+	'child_menu_selector': '.sub-menu',
+	// {String} Required sub menu toggle class.
+	'expanded_class': 'has-expanded-sub-menu',
+	// {Object} Object of attribute name and value pairs for created toggle button.
+	'button_attributes': {
+		// {String} Default button class.
+		'class': 'button-toggle-sub-menu',
+		// {Object/String} If object, attribute value dynamically changes. If string, value is static.
+		'aria-label': {
+			'collapse': 'Collapse child menu',
+			'expand': 'Expand child menu'
+		},
+	},
+	// {Object} Array of enabled functionality modes.
+	'mode': [ 'tab', 'esc', 'button', 'touch' ]
 };
 ```
 
