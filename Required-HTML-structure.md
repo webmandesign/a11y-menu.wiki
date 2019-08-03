@@ -4,7 +4,7 @@ For script to work well, you need to make sure your navigation menu follows this
 <Container>
   ⋮
   <MenuItem>
-    <a href="…">…</a>  <!-- Must be direct descendant of <MenuItem> -->
+    <a href="…">…</a> <!-- Must be direct descendant of <MenuItem> -->
     <SubMenuContainer> <!-- Must be direct descendant of <MenuItem> -->
       <MenuItem>
         <a href="…">…</a>
