@@ -4,7 +4,7 @@ Here is how to achieve that:
 
 ## 1. Configuring the script
 
-We can turn off the functionality we don't need via [script options](/webmandesign/a11y-menu/wiki/Options):
+We can turn off the functionality we don't need by providing the [`mode` option](/webmandesign/a11y-menu/wiki/Options):
 
 ```javascript
 var a11yMenuConfig = {
