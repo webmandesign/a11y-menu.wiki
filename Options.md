@@ -12,9 +12,7 @@ var a11yMenuConfig = {
 		'aria-label' : {
 			'collapse' : 'Collapse child menu',
 			'expand'   : 'Expand child menu'
-		},
-		// Alternatively use a string value for `aria-label` attribute:
-		'aria-label' : 'Toggle child menu'
+		}
 	},
 	'mode': [ 'tab', 'esc', 'button', 'touch' ]
 };
