@@ -1,4 +1,4 @@
-This is actually pretty easy use case when we only have a sub menu toggle button. Sub menus are being expanded and collapsed only on toggle button click/touch/press.
+Sub menus are being expanded and collapsed only on toggle button click/touch/press.
 
 Here is how to achieve that:
 
