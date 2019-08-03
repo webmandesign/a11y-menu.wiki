@@ -53,8 +53,8 @@ See above for default value.
 
 ### `mode` (optional)
  
-An array of enabled functionality modes in the script. By default all functionality modes are enabled.  
-Default is `[ 'tab', 'esc', 'button', 'touch' ]`. (`touch` mode requires the `tab` mode to be enabled.)
+An array of enabled functionality modes of the script. By default all functionality modes are enabled.  
+Default is `[ 'tab', 'esc', 'button', 'touch' ]`.
 
 
 ## Example: WordPress
