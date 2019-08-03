@@ -31,6 +31,7 @@ Now we also need some CSS code:
 		 * We can not hide a sub menu with `display: none;`
 		 * as it prevents any element within to receive focus,
 		 * thus rendering such sub menu completely inaccessible.
+		 * In this example we simply shrink the sub menu down.
 		 */
 		transform: scaleY(0);
 		transform-origin: top left;
