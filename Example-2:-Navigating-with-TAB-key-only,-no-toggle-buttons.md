@@ -17,6 +17,12 @@ var a11yMenuConfig = {
 Now we also need some CSS code:
 
 ```css
+/**
+ * We are displaying the whole menu on mobile devices,
+ * including the sub menus, so we don't need to style those.
+ * As we are using a mobile-first approach in our styles,
+ * we can target only larger screens:
+ */
 @media (min-width: 1025px) {
 
 	.sub-menu {
