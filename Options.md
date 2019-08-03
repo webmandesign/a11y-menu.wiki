@@ -12,7 +12,7 @@ var a11yMenuConfig = {
 		'aria-label' : {
 			'collapse' : 'Collapse child menu',
 			'expand'   : 'Expand child menu'
-		},
+		}
 	},
 	'mode': [ 'tab', 'esc', 'button', 'touch' ]
 };
