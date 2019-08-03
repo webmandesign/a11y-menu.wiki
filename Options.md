@@ -57,7 +57,7 @@ An array of enabled functionality modes of the script. By default all functional
 Default is `[ 'tab', 'esc', 'button', 'touch' ]`.
 
 
-## Example: WordPress
+## Example: Tweaking options in WordPress
 
 In WordPress you can configure the options with [`wp_localize_script()`](https://developer.wordpress.org/reference/functions/wp_localize_script/) after [enqueuing the `a11y-menu.dist.min.js` file](https://developer.wordpress.org/reference/functions/wp_enqueue_script/):
 ```php
