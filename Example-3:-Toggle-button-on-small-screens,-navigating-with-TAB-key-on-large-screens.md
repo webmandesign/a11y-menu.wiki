@@ -40,6 +40,7 @@ Leaving the script do its job we can control everything with some CSS code. Here
 			 * We can not hide a sub menu with `display: none;`
 			 * as it prevents any element within to receive focus,
 			 * thus rendering such sub menu completely inaccessible.
+			 * In this example we simply shrink the sub menu down.
 			 */
 			display: block;
 			transform: scaleY(0);
