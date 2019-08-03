@@ -4,17 +4,17 @@ Here is how to achieve that:
 
 ## 1. Configuring the script
 
-We can turn off the functionality we don't need by providing an empty values for [script options](/webmandesign/a11y-menu/wiki/Options):
+We can turn off the functionality we don't need via [script options](/webmandesign/a11y-menu/wiki/Options):
 
 ```javascript
 var a11yMenuConfig = {
-	'mode' : [ 'tab', 'esc', 'touch' ],
+	'mode' : [ 'tab', 'esc', 'touch' ]
 };
 ```
 
 ## 2. Apply CSS styles
 
-Everything else is controlled by some CSS code:
+Now we also need some CSS code:
 
 ```css
 @media (min-width: 1025px) {
