@@ -2,18 +2,18 @@ For script to work well, you need to make sure your navigation menu follows this
 
 ```html
 <Container>
-  ...
+  ⋮
   <MenuItem>
-    <a href="...">...</a>
+    <a href="…">…</a>
     <SubMenuContainer>
       <MenuItem>
-        <a href="...">...</a>
-        ...
+        <a href="…">…</a>
+        ⋮
       </MenuItem>
-      ...
+      ⋮
     </SubMenuContainer>
   </MenuItem>
-  ...
+  ⋮
 </Container>
 ```
 
