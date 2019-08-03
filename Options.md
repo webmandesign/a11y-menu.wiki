@@ -39,8 +39,8 @@ If a toggle button is being created by the script, you can tweak its attributes 
 ```
 // Providing object dynamically changes the value of `aria-label` attribute:
 'aria-label' : {
-  'collapse' : 'Collapse child menu',
-  'expand'   : 'Expand child menu'
+	'collapse' : 'Collapse child menu',
+	'expand'   : 'Expand child menu'
 }
 
 // Providing string sets a static value for `aria-label` attribute:
