@@ -14,9 +14,7 @@ var a11yMenuConfig = {
 
 ## 2. Apply CSS styles
 
-Everything else is controlled by some CSS code. We can hide sub menus with `display: none;` as we do not need to check the focus within.
-
-Here is the CSS code needed:
+We can hide sub menus with `display: none;` as we do not need to check the focus within. Here is the CSS code needed:
 
 ```css
 /* Toggling sub menu: */
