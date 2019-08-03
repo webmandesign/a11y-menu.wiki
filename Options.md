@@ -37,10 +37,14 @@ Default is `has-expanded-sub-menu`.
 
 If a toggle button is being created by the script, you can tweak its attributes here. Provide an object of `'attribute': 'value'` pairs. The only exception is `aria-label` attribute, where you can also provide an object as a value:
 ```
-'aria-label': {
-  'collapse': 'Collapse child menu',
-  'expand': 'Expand child menu',
+// Providing object dynamically changes the value of `aria-label` attribute:
+'aria-label' : {
+  'collapse' : 'Collapse child menu',
+  'expand'   : 'Expand child menu'
 }
+
+// Providing string sets a static value for `aria-label` attribute:
+'aria-label' : 'Toggle child menu'
 ```
 This will cause `aria-label` attribute value to toggle depending on the state of the sub menu (if sub menu is collapsed the `expand` value is used, if sub menu is expanded the `collapse` value is used).
 
