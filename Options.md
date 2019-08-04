@@ -78,7 +78,7 @@ function my_enqueue_a11y_menu() {
 		'mode' => array( 'tab', 'esc', 'button', 'touch' ),
 	);
 
-	wp_enqueue_script( 'a11y-menu', 'https://my.url/path/to/a11y-menu.dist.min.js', array(), '1.0.0', true );
+	wp_enqueue_script( 'a11y-menu', 'https://my.url/path/to/a11y-menu.dist.min.js', array(), '1.0.1', true );
 	wp_localize_script( 'a11y-menu', 'a11yMenuConfig', $options );
 }
 add_action( 'wp_enqueue_scripts', 'my_enqueue_a11y_menu' );
