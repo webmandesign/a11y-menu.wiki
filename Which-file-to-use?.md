@@ -7,7 +7,7 @@ In WordPress load the file using [wp_enqueue_script()](https://developer.wordpre
 <?php
 
 function my_enqueue_a11y_menu() {
-	wp_enqueue_script( 'a11y-menu', 'https://my.url/path/to/a11y-menu.dist.min.js', array(), '1.0.0', true );
+	wp_enqueue_script( 'a11y-menu', 'https://my.url/path/to/a11y-menu.dist.min.js', array(), '1.0.1', true );
 }
 add_action( 'wp_enqueue_scripts', 'my_enqueue_a11y_menu' );
 
