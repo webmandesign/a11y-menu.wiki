@@ -41,13 +41,15 @@ The only exception is `aria-label` attribute, where you can also provide an obje
 ```
 // Providing object dynamically changes the value of `aria-label` attribute:
 'aria-label' : {
-	'collapse' : 'Collapse child menu',
-	'expand'   : 'Expand child menu'
+	'collapse' : 'Collapse menu: %s',
+	'expand'   : 'Expand menu: %s'
 }
 
 // Providing string sets a static value for `aria-label` attribute:
 'aria-label' : 'Toggle child menu'
 ```
+
+**Tip**: You can use `%s` in dynamic button `aria-label` attribute values. This will get replaced with value of `data-submenu-label` attribute if it's applied on the link within parent menu item (the actual anchor tag preceding the sub-menu toggle button).
 
 See above for default value.
 
